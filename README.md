@@ -27,8 +27,8 @@ npm run build
 
 ## Publicacao
 
-O site e publicado no GitHub Pages por GitHub Actions:
+O site e publicado no GitHub Pages por um repositorio publico separado, mantendo este repositorio-fonte privado:
 
-https://artrobots-inteli.github.io/marketing-vendas-artrobots/
+https://artrobots-inteli.github.io/marketing-vendas-artrobots-pages/
 
-O workflow fica em `.github/workflows/deploy-pages.yml` e executa `npm ci`, `npm run build` e deploy do diretorio `build`.
+O repositorio publico de publicacao e `Artrobots-Inteli/marketing-vendas-artrobots-pages`. Este repositorio mantem CI de build em `.github/workflows/build.yml`.

@@ -3,9 +3,9 @@ const config = {
   tagline: 'Playbook comercial para patrocinio e parcerias',
   favicon: 'img/favicon.ico',
   url: 'https://artrobots-inteli.github.io',
-  baseUrl: '/marketing-vendas-artrobots/',
+  baseUrl: '/marketing-vendas-artrobots-pages/',
   organizationName: 'Artrobots-Inteli',
-  projectName: 'marketing-vendas-artrobots',
+  projectName: 'marketing-vendas-artrobots-pages',
   onBrokenLinks: 'throw',
   markdown: {
     hooks: {
