@@ -25,3 +25,10 @@ npm run start
 npm run build
 ```
 
+## Publicacao
+
+O site e publicado no GitHub Pages por GitHub Actions:
+
+https://artrobots-inteli.github.io/marketing-vendas-artrobots/
+
+O workflow fica em `.github/workflows/deploy-pages.yml` e executa `npm ci`, `npm run build` e deploy do diretorio `build`.
