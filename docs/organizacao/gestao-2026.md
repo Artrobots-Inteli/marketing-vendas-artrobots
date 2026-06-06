@@ -65,7 +65,7 @@ Responsaveis nominais:
 
 - Presidente: Kaian Moura.
 - Vice-Presidente: Mell Carneiro.
-- Vice-Presidente: Carlos Ícaro, tambem Diretor de Mecânica.
+- Vice-Presidente: Carlos Ícaro.
 
 Responsabilidades:
 
