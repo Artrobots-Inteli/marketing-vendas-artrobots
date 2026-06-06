@@ -36,14 +36,14 @@ Escopo deste registro:
 
 | Foto | Pessoa | Cargo publicado no site | Alocacao operacional 2026 | Camada operacional |
 | --- | --- | --- | --- | --- |
-| <img src="/marketing-vendas-artrobots/img/gestao-2026/kaian-moura.jpeg" alt="Kaian Moura" width="84" /> | Kaian Moura | Presidente | Presidente | Diretoria executiva |
+| <img src="/marketing-vendas-artrobots/img/gestao-2026/kaian-moura.jpeg" alt="Kaian Moura" width="84" /> | [Kaian Moura](https://br.linkedin.com/in/kaian-moura-56b8871b4) | Presidente | Presidente | Diretoria executiva |
 | <img src="/marketing-vendas-artrobots/img/gestao-2026/mell-carneiro.jpeg" alt="Mell Carneiro" width="84" /> | Mell Carneiro | Vice-Presidente | Vice-Presidente | Diretoria executiva |
 | <img src="/marketing-vendas-artrobots/img/gestao-2026/luiz-gustavo.jpeg" alt="Luiz Gustavo" width="84" /> | Luiz Gustavo | Diretor Financeiro | Diretor Financeiro | Diretoria financeira |
-| <img src="/marketing-vendas-artrobots/img/gestao-2026/nicolli-venino.jpeg" alt="Nicolli Venino" width="84" /> | Nicolli Venino | Diretora de Elétrica | Diretora de Elétrica | Diretoria tecnica |
-| <img src="/marketing-vendas-artrobots/img/gestao-2026/felipe-caiafa.jpeg" alt="Felipe Caiafa" width="84" /> | Felipe Caiafa | Diretor de Computação | Diretor de Computação | Diretoria tecnica |
+| <img src="/marketing-vendas-artrobots/img/gestao-2026/nicolli-venino.jpeg" alt="Nicolli Venino" width="84" /> | [Nicolli Venino](https://br.linkedin.com/in/nicolli-venino-santana-b84341254) | Diretora de Elétrica | Diretora de Elétrica | Diretoria tecnica |
+| <img src="/marketing-vendas-artrobots/img/gestao-2026/felipe-caiafa.jpeg" alt="Felipe Caiafa" width="84" /> | [Felipe Caiafa](https://br.linkedin.com/in/felipecaiafa) | Diretor de Computação | Diretor de Computação | Diretoria tecnica |
 | <img src="/marketing-vendas-artrobots/img/gestao-2026/gabriel-scatolin.jpeg" alt="Gabriel Scatolin" width="84" /> | Gabriel Scatolin | Diretor de Projetos | Diretor de Projetos | Diretoria de projetos |
-| <img src="/marketing-vendas-artrobots/img/gestao-2026/emanuelly-dias.jpeg" alt="Emanuelly Dias" width="84" /> | Emanuelly Dias | Diretora de Marketing | Diretora de Marketing | Diretoria de marketing |
-| <img src="/marketing-vendas-artrobots/img/gestao-2026/carlos-icaro.jpeg" alt="Carlos Ícaro" width="84" /> | Carlos Ícaro | Diretor de Mecânica | Vice-Presidente e Diretor de Mecânica | Diretoria executiva e diretoria tecnica |
+| <img src="/marketing-vendas-artrobots/img/gestao-2026/emanuelly-dias.jpeg" alt="Emanuelly Dias" width="84" /> | [Emanuelly Dias](https://br.linkedin.com/in/emanuelly-dias-2a0480305) | Diretora de Marketing | Diretora de Marketing | Diretoria de marketing |
+| <img src="/marketing-vendas-artrobots/img/gestao-2026/carlos-icaro.jpeg" alt="Carlos Ícaro" width="84" /> | [Carlos Ícaro](https://br.linkedin.com/in/carlosicaro/pt) | Diretor de Mecânica | Vice-Presidente e Diretor de Mecânica | Diretoria executiva e diretoria tecnica |
 
 ## Estrutura operacional da liga
 
@@ -63,9 +63,9 @@ Camadas da organizacao:
 
 Responsaveis nominais:
 
-- Presidente: Kaian Moura.
+- Presidente: [Kaian Moura](https://br.linkedin.com/in/kaian-moura-56b8871b4).
 - Vice-Presidente: Mell Carneiro.
-- Vice-Presidente: Carlos Ícaro.
+- Vice-Presidente: [Carlos Ícaro](https://br.linkedin.com/in/carlosicaro/pt).
 
 Responsabilidades:
 
@@ -93,7 +93,7 @@ Responsabilidades:
 
 Responsavel nominal:
 
-- Diretor de Computação: Felipe Caiafa.
+- Diretor de Computação: [Felipe Caiafa](https://br.linkedin.com/in/felipecaiafa).
 
 Responsabilidades:
 
@@ -106,7 +106,7 @@ Responsabilidades:
 
 Responsavel nominal:
 
-- Diretora de Elétrica: Nicolli Venino.
+- Diretora de Elétrica: [Nicolli Venino](https://br.linkedin.com/in/nicolli-venino-santana-b84341254).
 
 Responsabilidades:
 
@@ -119,7 +119,7 @@ Responsabilidades:
 
 Responsavel nominal:
 
-- Diretor de Mecânica: Carlos Ícaro.
+- Diretor de Mecânica: [Carlos Ícaro](https://br.linkedin.com/in/carlosicaro/pt).
 
 Responsabilidades:
 
@@ -145,7 +145,7 @@ Responsabilidades:
 
 Responsavel nominal:
 
-- Diretora de Marketing: Emanuelly Dias.
+- Diretora de Marketing: [Emanuelly Dias](https://br.linkedin.com/in/emanuelly-dias-2a0480305).
 
 Responsabilidades:
 
