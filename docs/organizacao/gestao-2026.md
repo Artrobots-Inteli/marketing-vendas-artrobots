@@ -19,11 +19,14 @@ Validacao tecnica adicional:
 
 - O HTML vivo de `https://artrobots.tech/` confirmou os nomes e cargos da lideranca.
 - A pagina `https://artrobots.tech/membros.html` esta no ar, mas nesta data contem apenas um template de card de membro, nao uma lista nominal completa.
+- As fotos da lideranca foram copiadas do repositorio versionado do site oficial, `Artrobots-Inteli/Site-2026`, pasta `assets/`, para `static/img/gestao-2026`. Os arquivos conferem byte a byte com os assets servidos no site vivo e reduzem dependencia de hotlink externo.
+- Carlos Ícaro tambem foi alocado como Vice-Presidente por instrucao direta da gestao em 2026-06-06, alem do cargo publicado de Diretor de Mecânica.
 - O site apresenta o texto visivel "Carlos Ícaro" como Diretor de Mecânica, mas o atributo `alt` da imagem aparece como "Carlos Paiva". Para este documento, prevalece o texto visivel do cargo no site, com a divergencia registrada como pendencia de saneamento.
 
 Escopo deste registro:
 
-- nomes e cargos publicados na gestao 2026;
+- nomes, fotos e cargos publicados na gestao 2026;
+- alocacoes operacionais informadas diretamente pela gestao;
 - estrutura operacional informada pela diretoria;
 - responsabilidades esperadas por diretoria;
 - relacao entre diretoria de projetos, POs e projetos ativos;
@@ -31,16 +34,16 @@ Escopo deste registro:
 
 ## Gestao nominal 2026
 
-| Pessoa | Cargo publicado | Camada operacional |
-| --- | --- | --- |
-| Kaian Moura | Presidente | Diretoria executiva |
-| Mell Carneiro | Vice-Presidente | Diretoria executiva |
-| Luiz Gustavo | Diretor Financeiro | Diretoria financeira |
-| Nicolli Venino | Diretora de Elétrica | Diretoria tecnica |
-| Felipe Caiafa | Diretor de Computação | Diretoria tecnica |
-| Gabriel Scatolin | Diretor de Projetos | Diretoria de projetos |
-| Emanuelly Dias | Diretora de Marketing | Diretoria de marketing |
-| Carlos Ícaro | Diretor de Mecânica | Diretoria tecnica |
+| Foto | Pessoa | Cargo publicado no site | Alocacao operacional 2026 | Camada operacional |
+| --- | --- | --- | --- | --- |
+| <img src="/marketing-vendas-artrobots/img/gestao-2026/kaian-moura.jpeg" alt="Kaian Moura" width="84" /> | Kaian Moura | Presidente | Presidente | Diretoria executiva |
+| <img src="/marketing-vendas-artrobots/img/gestao-2026/mell-carneiro.jpeg" alt="Mell Carneiro" width="84" /> | Mell Carneiro | Vice-Presidente | Vice-Presidente | Diretoria executiva |
+| <img src="/marketing-vendas-artrobots/img/gestao-2026/luiz-gustavo.jpeg" alt="Luiz Gustavo" width="84" /> | Luiz Gustavo | Diretor Financeiro | Diretor Financeiro | Diretoria financeira |
+| <img src="/marketing-vendas-artrobots/img/gestao-2026/nicolli-venino.jpeg" alt="Nicolli Venino" width="84" /> | Nicolli Venino | Diretora de Elétrica | Diretora de Elétrica | Diretoria tecnica |
+| <img src="/marketing-vendas-artrobots/img/gestao-2026/felipe-caiafa.jpeg" alt="Felipe Caiafa" width="84" /> | Felipe Caiafa | Diretor de Computação | Diretor de Computação | Diretoria tecnica |
+| <img src="/marketing-vendas-artrobots/img/gestao-2026/gabriel-scatolin.jpeg" alt="Gabriel Scatolin" width="84" /> | Gabriel Scatolin | Diretor de Projetos | Diretor de Projetos | Diretoria de projetos |
+| <img src="/marketing-vendas-artrobots/img/gestao-2026/emanuelly-dias.jpeg" alt="Emanuelly Dias" width="84" /> | Emanuelly Dias | Diretora de Marketing | Diretora de Marketing | Diretoria de marketing |
+| <img src="/marketing-vendas-artrobots/img/gestao-2026/carlos-icaro.jpeg" alt="Carlos Ícaro" width="84" /> | Carlos Ícaro | Diretor de Mecânica | Vice-Presidente e Diretor de Mecânica | Diretoria executiva e diretoria tecnica |
 
 ## Estrutura operacional da liga
 
@@ -62,6 +65,7 @@ Responsaveis nominais:
 
 - Presidente: Kaian Moura.
 - Vice-Presidente: Mell Carneiro.
+- Vice-Presidente: Carlos Ícaro, tambem Diretor de Mecânica.
 
 Responsabilidades:
 
@@ -191,7 +195,7 @@ O fluxo recomendado para evitar dispersao com apenas cerca de 20 membros:
 
 | Atividade | Responsavel | Apoio | Aprovacao |
 | --- | --- | --- | --- |
-| Priorizacao de projetos | Diretoria executiva | Diretoria de projetos | Presidente e vice-presidente |
+| Priorizacao de projetos | Diretoria executiva | Diretoria de projetos | Presidente e vice-presidencia |
 | Backlog de cada projeto | PO do projeto | Diretoria de projetos | Diretor de Projetos |
 | Decisoes de software, IA, dados e firmware | Computacao | POs e projetos | Diretor de Computacao |
 | Decisoes de sensores, placas e potencia | Eletrica | POs e projetos | Diretora de Eletrica |
@@ -222,5 +226,6 @@ O fluxo recomendado para evitar dispersao com apenas cerca de 20 membros:
 | Hipotese | Evidencia | Decisao | Criterio de aceite |
 | --- | --- | --- | --- |
 | A gestao 2026 pode ser documentada a partir do site oficial vivo | Site publica cargos e nomes na secao de lideranca | Usar o texto visivel do site como fonte nominal | Documento lista todos os cargos publicados com nome correspondente |
+| Carlos Ícaro tambem deve constar como Vice-Presidente | Instrucao direta da gestao em 2026-06-06 | Registrar Carlos Ícaro como Vice-Presidente e Diretor de Mecânica | Documento diferencia cargo publicado no site e alocacao operacional 2026 |
 | POs existem como camada operacional, mas nao tem nomes publicos no site | Estrutura informada pela diretoria inclui POs; pagina publica de membros nao lista POs reais | Registrar POs como camada e deixar nomes a confirmar | Nenhum nome de PO e inventado sem fonte |
 | A Artrobots precisa de uma estrutura enxuta para nao abrir frentes demais | Equipe tem cerca de 20 membros e projetos ja ativos | Organizar diretorias como centros de competencia compartilhados | Documento explicita fluxo entre projetos, POs e diretorias |
