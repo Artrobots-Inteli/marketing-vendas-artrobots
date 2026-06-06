@@ -3,6 +3,13 @@ const sidebars = {
     'index',
     {
       type: 'category',
+      label: 'Organizacao',
+      items: [
+        'organizacao/gestao-2026'
+      ]
+    },
+    {
+      type: 'category',
       label: 'Relatorios tecnicos',
       items: [
         'relatorios/2026-06-06-sambaiba-pd-aplicado',
