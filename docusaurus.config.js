@@ -1,6 +1,6 @@
 const config = {
-  title: 'Marketing e Vendas Artrobots',
-  tagline: 'Playbook comercial para patrocinio e parcerias',
+  title: 'Conhecimento Artrobots',
+  tagline: 'Relatorios tecnicos, decisoes e transparencia de conhecimento',
   favicon: 'img/favicon.ico',
   url: 'https://artrobots-inteli.github.io',
   baseUrl: '/marketing-vendas-artrobots-pages/',
@@ -33,13 +33,13 @@ const config = {
   ],
   themeConfig: {
     navbar: {
-      title: 'Artrobots Comercial',
+      title: 'Conhecimento Artrobots',
       items: [
         {
           type: 'docSidebar',
-          sidebarId: 'playbookSidebar',
+          sidebarId: 'conhecimentoSidebar',
           position: 'left',
-          label: 'Playbook'
+          label: 'Conhecimento'
         },
         {
           href: 'https://github.com/Artrobots-Inteli',

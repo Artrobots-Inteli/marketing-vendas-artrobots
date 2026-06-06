@@ -1,16 +1,20 @@
-# Marketing e Vendas Artrobots
+# Conhecimento Artrobots
 
-Repositorio privado para documentar o posicionamento comercial da Artrobots em patrocinios e parcerias B2B.
+Repositorio privado para documentar conhecimento tecnico, relatorios, decisoes e transparencia operacional da Artrobots.
 
 ## Conteudo
 
-- ICP B2B e persona operacional.
-- Servico prioritario.
-- Dor, valor entregue e resultado esperado.
-- Prospeccao ativa e passiva.
-- Roteiros SPIN e BANT.
-- Estrutura de proposta comercial.
-- Checklist de execucao.
+- Relatorios tecnicos.
+- Registros de decisao.
+- Rastreabilidade entre fatos, hipoteses, decisoes e proximos passos.
+- Documentacao de projetos, governanca e aprendizagem.
+- Acervo comercial historico.
+
+## Direcao atual
+
+Este repositorio deixa de ser apenas um playbook comercial. Ele passa a ser a base de conhecimento da Artrobots para preservar decisoes, investigacoes e evidencias tecnicas entre ciclos da equipe.
+
+Os documentos comerciais antigos permanecem acessiveis como acervo, mas nao devem ser lidos como a direcao estrategica atual sem considerar os relatorios mais recentes.
 
 ## Desenvolvimento local
 
