@@ -31,8 +31,10 @@ npm run build
 
 ## Publicacao
 
-O site e publicado no GitHub Pages por um repositorio publico separado, mantendo este repositorio-fonte privado:
+O caminho recomendado e publicar o Docusaurus pelo proprio repositorio principal, via GitHub Actions e GitHub Pages:
 
-https://artrobots-inteli.github.io/marketing-vendas-artrobots-pages/
+https://artrobots-inteli.github.io/marketing-vendas-artrobots/
 
-O repositorio publico de publicacao e `Artrobots-Inteli/marketing-vendas-artrobots-pages`. Este repositorio mantem CI de build em `.github/workflows/build.yml`.
+O workflow de publicacao fica em `.github/workflows/build.yml`.
+
+Observacao: como este repositorio e privado, a publicacao pelo proprio repositorio depende da configuracao/plano de GitHub Pages disponivel para a organizacao. Se a organizacao nao permitir Pages a partir de repositorios privados, existem duas alternativas: tornar este repositorio publico ou manter um repositorio publico separado apenas para o build estatico.

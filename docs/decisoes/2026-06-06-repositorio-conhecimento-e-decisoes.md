@@ -33,6 +33,8 @@ Reorientar este Docusaurus para ser um repositorio de:
 
 O nome historico do repositorio pode permanecer por enquanto, mas a experiencia de documentacao deve comunicar o novo escopo.
 
+Tambem foi decidido reduzir a dependencia de dois repositorios sempre que possivel. O caminho preferido e publicar o Docusaurus pelo proprio repositorio principal via GitHub Actions e GitHub Pages, evitando manter um segundo repositorio apenas com build estatico.
+
 ## Consequencias
 
 ### Positivas
@@ -41,12 +43,14 @@ O nome historico do repositorio pode permanecer por enquanto, mas a experiencia 
 - Decisoes deixam de depender apenas de conversa oral.
 - Relatorios podem conectar projetos, diretoria, parceiros e evidencias.
 - O acervo comercial continua disponivel, mas contextualizado.
+- A publicacao fica mais simples, pois fonte e deploy passam a viver no mesmo repositorio.
 
 ### Negativas ou riscos
 
 - O nome do repositorio ainda pode confundir novos membros.
 - Materiais antigos podem ser lidos como direcao atual se nao forem contextualizados.
 - A equipe precisa manter disciplina minima de registro para o repositorio nao virar acervo morto.
+- Como o repositorio principal e privado, publicar Pages pelo proprio repositorio depende da configuracao/plano disponivel na organizacao. Se isso nao estiver habilitado, sera necessario tornar o repositorio publico ou manter um repositorio publico de publicacao.
 
 ## Politica inicial de organizacao
 
@@ -62,6 +66,7 @@ O nome historico do repositorio pode permanecer por enquanto, mas a experiencia 
 - Pelo menos um registro de decisao deve explicar a mudanca de escopo.
 - A build local do Docusaurus deve passar.
 - A branch deve ser publicada no GitHub.
+- O workflow deve preparar publicacao via GitHub Pages no repositorio principal.
 
 ## Proxima iteracao
 

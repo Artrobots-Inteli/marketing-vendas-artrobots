@@ -3,9 +3,9 @@ const config = {
   tagline: 'Relatorios tecnicos, decisoes e transparencia de conhecimento',
   favicon: 'img/favicon.ico',
   url: 'https://artrobots-inteli.github.io',
-  baseUrl: '/marketing-vendas-artrobots-pages/',
+  baseUrl: '/marketing-vendas-artrobots/',
   organizationName: 'Artrobots-Inteli',
-  projectName: 'marketing-vendas-artrobots-pages',
+  projectName: 'marketing-vendas-artrobots',
   onBrokenLinks: 'throw',
   markdown: {
     hooks: {
