@@ -50,6 +50,7 @@ Para o contexto do Inteli, a competicao deve ser traduzida como formacao em tecn
 
 ## Relatorios recentes
 
+- [Gestao 2026 e organizacao operacional](./organizacao/gestao-2026.md)
 - [Relatorio tecnico: Artrobots x Sambaiba e P&D aplicado](./relatorios/2026-06-06-sambaiba-pd-aplicado.md)
 - [Relatorio tecnico: camada operacional comum de telemetria](./relatorios/2026-06-06-camada-operacional-telemetria.md)
 - [Registro de decisao: repositorio de conhecimento e decisoes](./decisoes/2026-06-06-repositorio-conhecimento-e-decisoes.md)
