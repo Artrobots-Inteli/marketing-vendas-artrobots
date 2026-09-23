@@ -1,40 +1,16 @@
-# Conhecimento Artrobots
+# Repositório descontinuado
 
-Repositorio privado para documentar conhecimento tecnico, relatorios, decisoes e transparencia operacional da Artrobots.
+Este repositório deixou de ser uma fonte editorial e não publica mais um site Docusaurus.
 
-## Conteudo
+Em 23 de setembro de 2026, todo o acervo foi incorporado à base privada de conhecimento do ArtroLove, em `Artrobots-Inteli/artrolove`, na área autenticada `/documentacao`. A migração inclui:
 
-- Relatorios tecnicos.
-- Registros de decisao.
-- Rastreabilidade entre fatos, hipoteses, decisoes e proximos passos.
-- Documentacao de projetos, governanca e aprendizagem.
-- Acervo comercial historico.
+- os nove materiais de parcerias e vendas;
+- a apresentação da base de conhecimento;
+- o registro da gestão 2026 e suas oito fotografias;
+- os dois relatórios técnicos;
+- o registro de decisão sobre a base única;
+- a documentação do centro de massa do Micro Hockey.
 
-## Direcao atual
+A integração foi versionada no commit [`734cbda`](https://github.com/Artrobots-Inteli/artrolove/commit/734cbda0e512cbe4f7809e1da5ef745730ebf172). O acesso depende de permissão na organização.
 
-Este repositorio deixa de ser apenas um playbook comercial. Ele passa a ser a base de conhecimento da Artrobots para preservar decisoes, investigacoes e evidencias tecnicas entre ciclos da equipe.
-
-Os documentos comerciais antigos permanecem acessiveis como acervo, mas nao devem ser lidos como a direcao estrategica atual sem considerar os relatorios mais recentes.
-
-## Desenvolvimento local
-
-```powershell
-npm install
-npm run start
-```
-
-## Build
-
-```powershell
-npm run build
-```
-
-## Publicacao
-
-O caminho recomendado e publicar o Docusaurus pelo proprio repositorio principal, via GitHub Actions e GitHub Pages:
-
-https://artrobots-inteli.github.io/marketing-vendas-artrobots/
-
-O workflow de publicacao fica em `.github/workflows/build.yml`.
-
-Observacao: como este repositorio e privado, a publicacao pelo proprio repositorio depende da configuracao/plano de GitHub Pages disponivel para a organizacao. Se a organizacao nao permitir Pages a partir de repositorios privados, existem duas alternativas: tornar este repositorio publico ou manter um repositorio publico separado apenas para o build estatico.
+O histórico deste repositório permanece disponível no Git para auditoria. Novos documentos e revisões devem ser feitos exclusivamente no ArtroLove.
